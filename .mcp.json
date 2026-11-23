@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "musikalis": {
+      "type": "http",
+      "url": "https://musikalis.com/api/mcp"
+    }
+  }
+}

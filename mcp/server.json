@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.musikalis/musikalis",
+  "title": "Musikalis: AI song generator",
+  "description": "Make complete songs with vocals from a description or your own lyrics, on your Musikalis account.",
+  "version": "1.0.0",
+  "websiteUrl": "https://musikalis.com/mcp",
+  "icons": [
+    {
+      "src": "https://musikalis.com/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://musikalis.com/api/mcp"
+    }
+  ]
+}
