@@ -5,7 +5,7 @@ description: Plan a story music video for a song - the story, the cast, the look
 
 # Music video storyboard
 
-This skill writes the plan a music video is made from. The plan has the same parts as Story MV on Musikalis (https://musikalis.com/ai-music-video): one story, one or two characters drawn on a character sheet, and a shot list in segments of up to 15 seconds. Current video models make clips of about that length, so each segment becomes one clip.
+This skill writes the plan a music video is made from. The plan has the same parts as [Story MV on Musikalis](https://musikalis.com/ai-music-video): one story, one or two characters drawn on a character sheet, and a shot list in segments of up to 15 seconds. Current video models make clips of about that length, so each segment becomes one clip.
 
 You give the user:
 
@@ -119,7 +119,7 @@ Draw the character sheet first and use it as the reference image for every shot.
 3. They paste the direction into the description box.
 4. Musikalis writes its shot plan from the direction, draws the character sheets and the cover, and makes a 15-second preview. The price of the whole video is shown before the user unlocks it. Then Musikalis films every segment with lip-sync, lays the song back over the cut, and adds subtitles and the title.
 
-Making music videos needs a Musikalis subscription. An account without one can make one free preview, using a song made on Musikalis. Prices: https://musikalis.com/pricing
+Making music videos needs a Musikalis subscription. An account without one can make one free preview, using a song made on Musikalis. Prices: [Musikalis pricing](https://musikalis.com/pricing)
 
 Write the direction like this, in up to 3,000 characters:
 

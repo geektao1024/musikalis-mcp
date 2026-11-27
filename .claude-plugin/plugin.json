@@ -1,6 +1,6 @@
 {
   "name": "musikalis",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Make songs with vocals on your Musikalis account and plan story music videos for them. Adds the Musikalis MCP server and two skills: make-song and music-video-storyboard.",
   "author": {
     "name": "Musikalis",

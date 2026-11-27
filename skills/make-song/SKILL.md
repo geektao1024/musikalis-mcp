@@ -5,7 +5,7 @@ description: Make a finished song with vocals, or an instrumental, on the user's
 
 # Make a song with Musikalis
 
-Musikalis turns a description, or lyrics with a title and style, into a finished song. Each request returns two versions in about one to three minutes, each with an MP3 link and cover art. Songs use the credits on the user's Musikalis account and are saved to their library on musikalis.com.
+[Musikalis](https://musikalis.com) turns a description, or lyrics with a title and style, into a finished song. Each request returns two versions in about one to three minutes, each with an MP3 link and cover art. Songs use the credits on the user's Musikalis account and are saved to their library on musikalis.com.
 
 This skill works through the Musikalis MCP server at `https://musikalis.com/api/mcp` and its four tools: `create_song`, `get_song`, `list_songs` and `get_account`.
 
@@ -17,9 +17,11 @@ If you cannot see `create_song`, the server is not connected. Do not call the HT
 - Claude on the web or desktop: Settings → Connectors → Add custom connector → `https://musikalis.com/api/mcp`.
 - ChatGPT: Settings → Apps → turn on developer mode in the advanced settings → create an app with `https://musikalis.com/api/mcp` and OAuth.
 - Codex: `codex mcp add musikalis --url https://musikalis.com/api/mcp`, then `codex mcp login musikalis`.
-- Cursor, VS Code and other clients: https://github.com/geektao1024/musikalis-mcp/tree/main/mcp
+- Cursor, VS Code and other clients: the [Musikalis MCP guide](https://musikalis.com/mcp) and the [config examples](https://github.com/geektao1024/musikalis-mcp/tree/main/mcp).
 
 Signing in opens a Musikalis page in the browser. New accounts get free credits.
+
+If the user would rather not connect anything, they can make the song in the browser with the [Musikalis AI song generator](https://musikalis.com/ai-song-generator).
 
 If a tool answers that the user is not signed in, the connection has expired or the app was disconnected: ask the user to sign in again from the app's MCP or connector settings.
 
