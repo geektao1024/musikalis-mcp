@@ -5,12 +5,16 @@
 <h1 align="center">Musikalis for AI assistants</h1>
 
 <p align="center">
-  Make songs with vocals and plan music videos from ChatGPT, Claude, Claude Code, Cursor, VS Code or Codex.
+  Make songs with vocals and music videos from ChatGPT, Claude, Claude Code, Cursor, VS Code or Codex.
   <br>
   <a href="https://musikalis.com">Website</a> ·
   <a href="https://musikalis.com/mcp">MCP guide</a> ·
   <a href="https://musikalis.com/ai-music-video">AI music video</a> ·
   <a href="README.zh-CN.md">中文说明</a>
+</p>
+
+<p align="center">
+  <a href="https://glama.ai/mcp/connectors/com.musikalis/musikalis"><img src="https://glama.ai/mcp/connectors/com.musikalis/musikalis/badges/score.svg" alt="Musikalis MCP connector on Glama"></a>
 </p>
 
 [Musikalis](https://musikalis.com) is an AI music generator. It makes complete songs with vocals from a description or your own lyrics, and turns songs into story music videos. This repository has what an AI assistant needs to use it:
