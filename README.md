@@ -63,7 +63,7 @@ Windsurf, Gemini CLI, API keys and the full tool reference: [mcp/README.md](mcp/
 
 ## Make a song
 
-The MCP server has four tools: `create_song`, `get_song`, `list_songs` and `get_account`. One request gives two versions of the song in about one to three minutes. The `make-song` skill tells the assistant when to write the lyrics itself, how to write the style line, how long to wait between checks and when to warn about commercial use.
+The MCP server has seven tools: `create_song`, `get_song`, `list_songs`, `get_account`, `estimate_music_video_cost`, `create_music_video` and `get_music_video`. One song request gives two versions in about one to three minutes. `create_music_video` turns one of your songs into a story music video (story, character, cover and a 15-second lip-synced preview, 16:9 or vertical 9:16; needs a plan), and `get_music_video` returns the preview and the page where the whole song is unlocked. The `make-song` skill tells the assistant when to write the lyrics itself, how to write the style line, how long to wait between checks and when to warn about commercial use.
 
 ## Plan a music video
 
